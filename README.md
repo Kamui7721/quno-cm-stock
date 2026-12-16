@@ -5,7 +5,7 @@ Baue eine vollständige Web-App namens "QUNO x CM" — ein Inventur-Management-T
 ---
 
 PASSWORTSCHUTZ:
-Vor dem Zugang zur App steht eine Login-Seite mit festem Passwort (vorerst: "clubmichel2026"). Kein User-System, kein Supabase Auth — nur ein simpler Passwort-Check im Frontend mit sessionStorage.
+Vor dem Zugang zur App steht eine Login-Seite mit festem Passwort (Passwort nicht im Repo hinterlegen). Kein User-System, kein Supabase Auth — nur ein simpler Passwort-Check im Frontend mit sessionStorage.
 
 ---
 
